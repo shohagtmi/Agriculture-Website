@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ── Primary SEO ──────────────────────────────────────── -->
+  <title>কৃষি ব্লগ: কৃষি তথ্য, চাষাবাদ ও কৃষি ব্যবসার গাইড | কৃষি বাংলাদেশ</title>
+  <meta name="description"
+        content="বাংলাদেশের কৃষি নিয়ে সহজ বাংলায় লেখা নিবন্ধ ও গাইড। চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, স্মার্ট ফার্মিং ও সরকারি সুবিধার তথ্য এক জায়গায় পড়ুন।">
+  <meta name="author"  content="Agriculture BD">
+  <meta name="robots"  content="index, follow">
+
+  <!-- ── Canonical ────────────────────────────────────────── -->
+  <link rel="canonical" href="https://shohagtmi.github.io/Agriculture-Website/blog.html">
+
+  <!-- ── Open Graph ────────────────────────────────────────── -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="কৃষি ব্লগ: কৃষি তথ্য, চাষাবাদ ও কৃষি ব্যবসার গাইড | কৃষি বাংলাদেশ">
+  <meta property="og:description" content="বাংলাদেশের কৃষি নিয়ে সহজ বাংলায় লেখা নিবন্ধ ও গাইড। চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, স্মার্ট ফার্মিং ও সরকারি সুবিধার তথ্য এক জায়গায় পড়ুন।">
+  <meta property="og:url"         content="https://shohagtmi.github.io/Agriculture-Website/blog.html">
+  <meta property="og:site_name"   content="Agriculture BD">
+  <meta property="og:locale"      content="bn_BD">
+  <meta property="og:image"       content="https://shohagtmi.github.io/Agriculture-Website/images/og-default.jpg">
+
+  <!-- ── Twitter Card ─────────────────────────────────────── -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="কৃষি ব্লগ: কৃষি তথ্য, চাষাবাদ ও কৃষি ব্যবসার গাইড | কৃষি বাংলাদেশ">
+  <meta name="twitter:description" content="বাংলাদেশের কৃষি নিয়ে সহজ বাংলায় লেখা নিবন্ধ ও গাইড। চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, স্মার্ট ফার্মিং ও সরকারি সুবিধার তথ্য এক জায়গায় পড়ুন।">
+  <meta name="twitter:image"       content="https://shohagtmi.github.io/Agriculture-Website/images/og-default.jpg">
+
+  <!-- ── Schema: BreadcrumbList ────────────────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "হোম", "item": "https://shohagtmi.github.io/Agriculture-Website/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://shohagtmi.github.io/Agriculture-Website/blog.html" }
+    ]
+  }
+  </script>
+
+  <!-- ── Schema: CollectionPage ────────────────────────────── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "কৃষি ব্লগ: বাংলাদেশের কৃষি তথ্য, গাইড ও পরামর্শ",
+    "url": "https://shohagtmi.github.io/Agriculture-Website/blog.html",
+    "inLanguage": "bn",
+    "description": "বাংলাদেশের কৃষি নিয়ে সহজ বাংলায় লেখা নিবন্ধ ও গাইড। চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, স্মার্ট ফার্মিং ও সরকারি সুবিধার তথ্য এক জায়গায় পড়ুন।",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "কৃষি বাংলাদেশ",
+      "url": "https://shohagtmi.github.io/Agriculture-Website/"
+    }
+  }
+  </script>
+
+  <!-- ── Shared CSS ───────────────────────────────────────── -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* ── blog.html page-specific (small additions only) ── */
+    .hub { max-width: 960px; margin: 0 auto; }
+    .sec[id] { scroll-margin-top: 72px; }
+    .hub p { line-height: 1.8; }
+    .hub-intro p { font-size: 14px; color: #374151; margin-bottom: 12px; max-width: 760px; }
+    .cat-nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    .cat-nav a { font-size: 12px; font-weight: 600; color: var(--green-main); background: var(--green-pale); border-radius: var(--radius-sm); padding: 6px 12px; transition: background .15s, color .15s; }
+    .cat-nav a:hover { background: var(--green-main); color: #fff; }
+    .hub-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 8px; }
+    .hub-more { font-size: 12px; font-weight: 600; color: var(--green-main); }
+    .guide-row { display: flex; gap: 14px; align-items: flex-start; background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 14px; transition: box-shadow .15s, border-color .15s; }
+    .guide-row:hover { border-color: var(--green-light); box-shadow: var(--shadow-card); }
+    .guide-ico { width: 52px; height: 52px; border-radius: var(--radius-md); display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
+    .guide-title { font-size: 14px; font-weight: 700; line-height: 1.45; margin-bottom: 4px; color: var(--green-mid); }
+    .guide-desc { font-size: 12px; color: var(--text-secondary); line-height: 1.6; margin-bottom: 6px; }
+    .svc-emoji { font-size: 32px; }
+    .hub .card h3 { font-size: 14px; line-height: 1.5; margin-bottom: 10px; }
+    .hub .faq-q:focus-visible, .cat-nav a:focus-visible, .guide-row:focus-visible, .blog-card:focus-visible, .svc-card:focus-visible { outline: 2px solid var(--green-light); outline-offset: 2px; }
+    .hub .faq-a a { color: var(--green-main); text-decoration: underline; }
+    .note-box { background: var(--green-pale); border-left: 4px solid var(--green-light); border-radius: 0 var(--radius-md) var(--radius-md) 0; padding: 12px 16px; font-size: 13px; color: var(--green-main); line-height: 1.7; margin-top: 16px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav class="site-nav" aria-label="প্রধান নেভিগেশন">
+
+    <!-- Logo -->
+    <a href="index.html" class="nav-logo" aria-label="কৃষি বাংলাদেশ — হোমপেজ">
+      <svg width="36" height="36" viewBox="0 0 36 36" fill="none"
+           xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <rect width="36" height="36" rx="8" fill="#1A4D00"/>
+        <path d="M18 6C10 10 8 20 12 28C16 20 24 16 28 10C24 8 20 6 18 6Z" fill="#7DC226"/>
+        <path d="M18 6C18 14 16 22 12 28" stroke="#A8E040" stroke-width="1.2" stroke-linecap="round"/>
+        <path d="M12 28C10 30 9 32 10 33"  stroke="#A8E040" stroke-width="1"   stroke-linecap="round"/>
+        <path d="M12 28C13 31 14 33 13 34" stroke="#A8E040" stroke-width="1"   stroke-linecap="round"/>
+      </svg>
+      <div class="logo-text">
+        <span class="logo-bn">কৃষি বাংলাদেশ</span>
+        <span class="logo-en">Agriculture BD</span>
+      </div>
+    </a>
+
+    <!-- Desktop nav links -->
+    <div class="nav-links">
+      <a href="index.html">হোম</a>
+      <a href="krishi.html">কৃষি</a>
+      <a href="krishi-byabosa.html">কৃষি ব্যবসা</a>
+      <a href="krishi-rin.html">কৃষি ঋণ</a>
+      <a href="smart-farming.html">Smart Farming</a>
+      <a href="digital-agriculture.html">Digital Agriculture</a>
+      <a href="krishi-ponno.html">কৃষি পণ্য</a>
+      <a href="sorkari-shubidha.html">সরকারি সুবিধা</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Hamburger button (mobile) -->
+    <button class="nav-hamburger"
+            aria-expanded="false"
+            aria-label="মেনু খুলুন"
+            aria-controls="mobile-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <nav class="nav-mobile" id="mobile-nav" aria-label="মোবাইল নেভিগেশন">
+    <a href="index.html">হোম</a>
+    <a href="krishi.html">কৃষি</a>
+    <a href="krishi-byabosa.html">কৃষি ব্যবসা</a>
+    <a href="krishi-rin.html">কৃষি ঋণ</a>
+    <a href="smart-farming.html">Smart Farming</a>
+    <a href="digital-agriculture.html">Digital Agriculture</a>
+    <a href="krishi-ponno.html">কৃষি পণ্য</a>
+    <a href="sorkari-shubidha.html">সরকারি সুবিধা</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+  </nav>
+</header>
+
+
+<main id="main-content">
+
+  <!-- ── Breadcrumb ────────────────────────────────────────── -->
+  <nav class="breadcrumb" aria-label="breadcrumb">
+    <a href="index.html">হোম</a>
+    <span aria-hidden="true">›</span>
+    <span aria-current="page">Blog</span>
+  </nav>
+
+  <!-- ── Hero ──────────────────────────────────────────────── -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero-text">
+      <p class="hero-badge">🌿 কৃষি গাইড হাব</p>
+      <h1 id="hero-heading">কৃষি ব্লগ: বাংলাদেশের কৃষি তথ্য, গাইড ও পরামর্শ</h1>
+      <p class="hero-desc">
+        বাংলাদেশের কৃষি, চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, আধুনিক প্রযুক্তি এবং কৃষিপণ্য সম্পর্কে সহজ বাংলায় প্রয়োজনীয় গাইড ও তথ্য জানুন।
+      </p>
+      <div class="hero-btns">
+        <a href="#categories" class="btn btn-green">বিষয় বেছে নিন</a>
+        <a href="#guides" class="btn btn-outline">সব মূল গাইড</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Introduction ──────────────────────────────────────── -->
+  <section class="sec" aria-labelledby="intro-heading">
+    <div class="hub hub-intro">
+      <h2 id="intro-heading" class="sec-title">এই পেজে কী পাবেন</h2>
+      <p>কৃষি বাংলাদেশের সব কৃষি গাইড এখানে বিষয় অনুযায়ী সাজানো আছে। চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, স্মার্ট ফার্মিং, ডিজিটাল কৃষি, কৃষিপণ্য ও সরকারি সুবিধা, যে বিষয়ে জানতে চান সেই গাইডে সরাসরি যেতে পারবেন।</p>
+      <p>নতুন কৃষক বা উদ্যোক্তা হলে কৃষি ও কৃষি ব্যবসার গাইড দিয়ে শুরু করতে পারেন। অর্থায়ন বা সরকারি সহায়তা খুঁজলে কৃষি ঋণ ও সরকারি সুবিধার পেজ দেখুন।</p>
+      <p>ঋণের শর্ত, ভর্তুকি বা কর্মসূচির তথ্য সময়ের সঙ্গে বদলায়। সিদ্ধান্ত নেওয়ার আগে উপজেলা কৃষি অফিস বা সংশ্লিষ্ট সরকারি দফতর থেকে সর্বশেষ তথ্য যাচাই করুন।</p>
+    </div>
+  </section>
+
+  <!-- ── Category Navigation ───────────────────────────────── -->
+  <section id="categories" class="sec sec-bg" aria-labelledby="categories-heading">
+    <div class="hub">
+      <h2 id="categories-heading" class="sec-title">বিষয় অনুযায়ী দেখুন</h2>
+      <p class="sec-sub">যে ক্যাটাগরি দরকার, সেটিতে ক্লিক করলে সরাসরি ওই অংশে যাবেন</p>
+      <nav class="cat-nav" aria-label="ক্যাটাগরি অনুযায়ী নেভিগেশন"><a href="#cat-krishi">কৃষি ও চাষাবাদ</a><a href="#cat-byabosa">কৃষি ব্যবসা</a><a href="#cat-rin">কৃষি ঋণ ও অর্থায়ন</a><a href="#cat-smart">Smart Farming</a><a href="#cat-digital">Digital Agriculture</a><a href="#cat-ponno">কৃষিপণ্য ও বাজারজাতকরণ</a><a href="#cat-sorkari">সরকারি কৃষি সুবিধা</a></nav>
+    </div>
+  </section>
+
+  <!-- ── Featured Guides ───────────────────────────────────── -->
+  <section id="featured" class="sec" aria-labelledby="featured-heading">
+    <div class="hub">
+      <h2 id="featured-heading" class="sec-title">শুরু করার জন্য দুটি গাইড</h2>
+      <p class="sec-sub">কৃষি সম্পর্কে সামগ্রিক ধারণা ও ব্যবসা শুরুর পরিকল্পনা</p>
+      <div class="grid-2">
+      <a href="krishi.html" class="blog-card">
+        <div class="blog-card-img" style="background:#EAF3DE" aria-hidden="true">🌾</div>
+        <div class="blog-card-body">
+          <p class="blog-card-cat">কৃষি ও চাষাবাদ</p>
+          <h3 class="blog-card-title">বাংলাদেশের কৃষি: চাষাবাদ, ফসল ও আধুনিক কৃষি পদ্ধতি</h3>
+          <p class="hub-desc">ধান, পাট, গম, সবজি, ফল, মাছ ও পশুপালন — প্রধান ফসল ও চাষ পদ্ধতির সামগ্রিক ধারণা।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+      <a href="krishi-byabosa.html" class="blog-card">
+        <div class="blog-card-img" style="background:#FFF8E1" aria-hidden="true">📊</div>
+        <div class="blog-card-body">
+          <p class="blog-card-cat">কৃষি ব্যবসা</p>
+          <h3 class="blog-card-title">কৃষি ব্যবসা: বাংলাদেশে শুরু করার উপায়, আইডিয়া ও পরিকল্পনা</h3>
+          <p class="hub-desc">ব্যবসার ধরন, কম পুঁজির আইডিয়া, শুরুর ধাপ, খরচের পরিকল্পনা, বাজারজাতকরণ ও ঝুঁকির কথা।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Category-wise Guides ──────────────────────────────── -->
+
+  <section id="cat-krishi" class="sec" aria-labelledby="cat-krishi-h">
+    <div class="hub">
+      <h2 id="cat-krishi-h" class="sec-title">কৃষি ও চাষাবাদ</h2>
+      <p class="sec-sub">ফসল, মাটি ও চাষাবাদের মূল বিষয়গুলো এক জায়গায় দেখতে চাইলে এখান থেকে শুরু করুন।</p>
+      <a href="krishi.html" class="guide-row">
+        <span class="guide-ico" style="background:#EAF3DE" aria-hidden="true">🌾</span>
+        <div>
+          <h3 class="guide-title">বাংলাদেশের কৃষি: চাষাবাদ, ফসল ও আধুনিক কৃষি পদ্ধতি</h3>
+          <p class="guide-desc">ধান, পাট, গম, সবজি, ফল, মাছ ও পশুপালন — প্রধান ফসল ও চাষ পদ্ধতির সামগ্রিক ধারণা।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="cat-byabosa" class="sec sec-bg" aria-labelledby="cat-byabosa-h">
+    <div class="hub">
+      <h2 id="cat-byabosa-h" class="sec-title">কৃষি ব্যবসা</h2>
+      <p class="sec-sub">নিজের কৃষি উদ্যোগ শুরু করার আগে ধাপে ধাপে পরিকল্পনা করতে এই গাইড কাজে লাগবে।</p>
+      <a href="krishi-byabosa.html" class="guide-row">
+        <span class="guide-ico" style="background:#FFF8E1" aria-hidden="true">📊</span>
+        <div>
+          <h3 class="guide-title">কৃষি ব্যবসা: বাংলাদেশে শুরু করার উপায়, আইডিয়া ও পরিকল্পনা</h3>
+          <p class="guide-desc">ব্যবসার ধরন, কম পুঁজির আইডিয়া, শুরুর ধাপ, খরচের পরিকল্পনা, বাজারজাতকরণ ও ঝুঁকির কথা।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="cat-rin" class="sec" aria-labelledby="cat-rin-h">
+    <div class="hub">
+      <h2 id="cat-rin-h" class="sec-title">কৃষি ঋণ ও অর্থায়ন</h2>
+      <p class="sec-sub">চাষাবাদ বা ব্যবসার জন্য অর্থের প্রয়োজন হলে ঋণের সাধারণ নিয়ম এখানে পাবেন।</p>
+      <a href="krishi-rin.html" class="guide-row">
+        <span class="guide-ico" style="background:#E8F5E9" aria-hidden="true">💰</span>
+        <div>
+          <h3 class="guide-title">কৃষি ঋণ: আবেদন করার নিয়ম, যোগ্যতা ও প্রয়োজনীয় কাগজপত্র</h3>
+          <p class="guide-desc">যোগ্যতা, কাগজপত্র, ধাপে ধাপে আবেদন, জামানতবিহীন ঋণ এবং ঋণ না পেলে করণীয়।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="cat-smart" class="sec sec-bg" aria-labelledby="cat-smart-h">
+    <div class="hub">
+      <h2 id="cat-smart-h" class="sec-title">Smart Farming</h2>
+      <p class="sec-sub">মাঠে প্রযুক্তি ব্যবহারের সুবিধা, সীমাবদ্ধতা ও শুরুর উপায় নিয়ে সহজ আলোচনা।</p>
+      <a href="smart-farming.html" class="guide-row">
+        <span class="guide-ico" style="background:#E3F2FD" aria-hidden="true">🛰️</span>
+        <div>
+          <h3 class="guide-title">বাংলাদেশে স্মার্ট ফার্মিং: আধুনিক কৃষি প্রযুক্তির সহজ গাইড</h3>
+          <p class="guide-desc">সেন্সর, স্মার্ট সেচ, ড্রোন ও ডেটার ব্যবহার, আর ছোট কৃষক কীভাবে ধাপে ধাপে শুরু করতে পারেন।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="cat-digital" class="sec" aria-labelledby="cat-digital-h">
+    <div class="hub">
+      <h2 id="cat-digital-h" class="sec-title">Digital Agriculture</h2>
+      <p class="sec-sub">ফোন, ইন্টারনেট ও অ্যাপের মাধ্যমে কৃষি তথ্য ও পরামর্শ পাওয়ার উপায় জানুন।</p>
+      <a href="digital-agriculture.html" class="guide-row">
+        <span class="guide-ico" style="background:#EDE7F6" aria-hidden="true">📱</span>
+        <div>
+          <h3 class="guide-title">ডিজিটাল কৃষি কী? বাংলাদেশের কৃষকের জন্য অ্যাপ, তথ্য ও অনলাইন সেবার গাইড</h3>
+          <p class="guide-desc">কৃষি কল সেন্টার, সরকারি ওয়েবসাইট, অ্যাপ, বাজারদর এবং অনলাইনে কেনাবেচার তথ্য ও সতর্কতা।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="cat-ponno" class="sec sec-bg" aria-labelledby="cat-ponno-h">
+    <div class="hub">
+      <h2 id="cat-ponno-h" class="sec-title">কৃষিপণ্য ও বাজারজাতকরণ</h2>
+      <p class="sec-sub">ফসল তোলার পর থেকে ক্রেতার হাতে পৌঁছানো পর্যন্ত ধাপগুলো এখানে সহজ ভাষায় আছে।</p>
+      <a href="krishi-ponno.html" class="guide-row">
+        <span class="guide-ico" style="background:#EFEBE9" aria-hidden="true">🥕</span>
+        <div>
+          <h3 class="guide-title">বাংলাদেশের কৃষিপণ্য: ধরন, মান, সংরক্ষণ ও বাজারজাতকরণ</h3>
+          <p class="guide-desc">কৃষিপণ্যের ধরন, মান যাচাই, বাছাই, সংরক্ষণ, প্যাকেজিং ও বাজারদর যাচাইয়ের নিয়ম।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section id="cat-sorkari" class="sec" aria-labelledby="cat-sorkari-h">
+    <div class="hub">
+      <h2 id="cat-sorkari-h" class="sec-title">সরকারি কৃষি সুবিধা</h2>
+      <p class="sec-sub">কোন ধরনের সরকারি সহায়তা থাকতে পারে এবং সঠিক তথ্য কোথায় যাচাই করবেন, তা জানুন।</p>
+      <a href="sorkari-shubidha.html" class="guide-row">
+        <span class="guide-ico" style="background:#FCE4EC" aria-hidden="true">🏛️</span>
+        <div>
+          <h3 class="guide-title">কৃষকদের সরকারি সুযোগ-সুবিধা: ভর্তুকি, প্রণোদনা ও সহায়তা কর্মসূচি</h3>
+          <p class="guide-desc">ভর্তুকি, প্রণোদনা, যন্ত্রপাতি সহায়তা, যোগ্যতা, আবেদনের সাধারণ ধাপ ও অফিসিয়াল তথ্যের উৎস।</p>
+          <span class="hub-more">বিস্তারিত পড়ুন</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── Main Guides ───────────────────────────────────────── -->
+  <section id="guides" class="sec" aria-labelledby="guides-heading">
+    <div class="hub">
+      <h2 id="guides-heading" class="sec-title">আমাদের কৃষি বিষয়ক মূল গাইড</h2>
+      <p class="sec-sub">সাইটের সাতটি মূল গাইড এক নজরে</p>
+      <div class="grid-4">
+        <a href="krishi.html" class="svc-card">
+          <div class="svc-img" style="background:#EAF3DE" aria-hidden="true"><span class="svc-emoji">🌾</span></div>
+          <div class="svc-body"><h3>কৃষি ও চাষাবাদ</h3><p>বাংলাদেশের কৃষি</p></div>
+        </a>
+        <a href="krishi-byabosa.html" class="svc-card">
+          <div class="svc-img" style="background:#FFF8E1" aria-hidden="true"><span class="svc-emoji">📊</span></div>
+          <div class="svc-body"><h3>কৃষি ব্যবসা</h3><p>কৃষি ব্যবসা</p></div>
+        </a>
+        <a href="krishi-rin.html" class="svc-card">
+          <div class="svc-img" style="background:#E8F5E9" aria-hidden="true"><span class="svc-emoji">💰</span></div>
+          <div class="svc-body"><h3>কৃষি ঋণ ও অর্থায়ন</h3><p>কৃষি ঋণ</p></div>
+        </a>
+        <a href="smart-farming.html" class="svc-card">
+          <div class="svc-img" style="background:#E3F2FD" aria-hidden="true"><span class="svc-emoji">🛰️</span></div>
+          <div class="svc-body"><h3>Smart Farming</h3><p>বাংলাদেশে স্মার্ট ফার্মিং</p></div>
+        </a>
+        <a href="digital-agriculture.html" class="svc-card">
+          <div class="svc-img" style="background:#EDE7F6" aria-hidden="true"><span class="svc-emoji">📱</span></div>
+          <div class="svc-body"><h3>Digital Agriculture</h3><p>ডিজিটাল কৃষি কী</p></div>
+        </a>
+        <a href="krishi-ponno.html" class="svc-card">
+          <div class="svc-img" style="background:#EFEBE9" aria-hidden="true"><span class="svc-emoji">🥕</span></div>
+          <div class="svc-body"><h3>কৃষিপণ্য ও বাজারজাতকরণ</h3><p>বাংলাদেশের কৃষিপণ্য</p></div>
+        </a>
+        <a href="sorkari-shubidha.html" class="svc-card">
+          <div class="svc-img" style="background:#FCE4EC" aria-hidden="true"><span class="svc-emoji">🏛️</span></div>
+          <div class="svc-body"><h3>সরকারি কৃষি সুবিধা</h3><p>কৃষকদের সরকারি সুযোগ-সুবিধা</p></div>
+        </a>
+      </div>
+
+      <h3 class="sec-title mt-16" style="font-size:15px">সহায়ক রিসোর্স</h3>
+      <a href="faq.html" class="guide-row">
+        <span class="guide-ico" style="background:#E8EAF6" aria-hidden="true">❓</span>
+        <span>
+          <span class="guide-title" style="display:block">কৃষি বিষয়ক সাধারণ প্রশ্ন ও উত্তর</span>
+          <span class="guide-desc" style="display:block">ঋণ, সরকারি সুবিধা, চাষাবাদ, কৃষি ব্যবসা ও স্মার্ট ফার্মিং নিয়ে সাধারণ প্রশ্নের সংক্ষিপ্ত উত্তর।</span>
+          <span class="hub-more">প্রশ্নোত্তর দেখুন</span>
+        </span>
+      </a>
+      <p class="note-text">হোমপেজে ফিরতে চাইলে <a href="index.html" style="color:var(--green-main);text-decoration:underline">কৃষি বাংলাদেশের হোম</a> দেখুন।</p>
+    </div>
+  </section>
+
+  <!-- ── Coming Soon ───────────────────────────────────────── -->
+  <section id="coming-soon" class="sec sec-bg" aria-labelledby="soon-heading">
+    <div class="hub">
+      <h2 id="soon-heading" class="sec-title">শীঘ্রই আসছে নতুন কৃষি বিষয়ক লেখা</h2>
+      <p class="sec-sub">নিচের বিষয়গুলো প্রকাশের জন্য প্রস্তাবিত। এগুলো এখনো প্রকাশিত হয়নি।</p>
+      <div class="grid-3">
+      <div class="card">
+        <p class="blog-card-cat">কৃষি ও চাষাবাদ</p>
+        <h3>বোরো ধানের বীজতলা তৈরির ধাপ</h3>
+        <span class="scheme-badge">শীঘ্রই আসছে</span>
+      </div>
+      <div class="card">
+        <p class="blog-card-cat">কৃষি ও চাষাবাদ</p>
+        <h3>শীতকালীন সবজি চাষের মাসওয়ারি তালিকা</h3>
+        <span class="scheme-badge">শীঘ্রই আসছে</span>
+      </div>
+      <div class="card">
+        <p class="blog-card-cat">কৃষি ব্যবসা</p>
+        <h3>ছোট নার্সারি ব্যবসার প্রাথমিক পরিকল্পনা</h3>
+        <span class="scheme-badge">শীঘ্রই আসছে</span>
+      </div>
+      <div class="card">
+        <p class="blog-card-cat">কৃষি ঋণ ও অর্থায়ন</p>
+        <h3>কৃষি ঋণের প্রকল্প পরিকল্পনা লেখার নিয়ম</h3>
+        <span class="scheme-badge">শীঘ্রই আসছে</span>
+      </div>
+      <div class="card">
+        <p class="blog-card-cat">কৃষিপণ্য ও বাজারজাতকরণ</p>
+        <h3>কৃষিপণ্য সংরক্ষণের সাধারণ নিয়ম</h3>
+        <span class="scheme-badge">শীঘ্রই আসছে</span>
+      </div>
+      <div class="card">
+        <p class="blog-card-cat">Digital Agriculture</p>
+        <h3>কৃষি কল সেন্টার ও অনলাইন তথ্যসেবা ব্যবহারের নিয়ম</h3>
+        <span class="scheme-badge">শীঘ্রই আসছে</span>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FAQ ───────────────────────────────────────────────── -->
+  <section id="faq" class="sec" aria-labelledby="faq-heading">
+    <div class="hub">
+      <h2 id="faq-heading" class="sec-title">সচরাচর জিজ্ঞাসা</h2>
+      <p class="sec-sub">এই পেজ নিয়ে কয়েকটি সাধারণ প্রশ্ন</p>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">কৃষি বাংলাদেশ Blog-এ কী ধরনের তথ্য পাওয়া যাবে?<span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">এখানে চাষাবাদ, কৃষি ব্যবসা, কৃষি ঋণ, স্মার্ট ফার্মিং, ডিজিটাল কৃষি, কৃষিপণ্য ও সরকারি সুবিধা নিয়ে সহজ বাংলায় লেখা গাইড পাবেন। ভবিষ্যতে আলাদা কৃষি লেখাও যোগ হবে।</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">কৃষি বিষয়ক গাইডগুলো কোথায় পাওয়া যাবে?<span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">এই পেজের ক্যাটাগরি অংশ বা “মূল গাইড” অংশ থেকে সংশ্লিষ্ট গাইডে যেতে পারবেন। প্রতিটি গাইডের নিজস্ব সূচিপত্র আছে, তাই দরকারি অংশে সহজে পৌঁছানো যায়।</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">কৃষি ঋণ ও সরকারি সুবিধার তথ্য কীভাবে যাচাই করব?<span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">শর্ত ও কর্মসূচি বদলাতে পারে, তাই উপজেলা কৃষি অফিস, <a href="https://www.dae.gov.bd" rel="noopener noreferrer">কৃষি সম্প্রসারণ অধিদপ্তর</a> বা <a href="https://www.bb.org.bd" rel="noopener noreferrer">বাংলাদেশ ব্যাংকের</a> ওয়েবসাইট থেকে সর্বশেষ তথ্য দেখে নিন। কৃষি হেল্পলাইন: ১৬১২৩।</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">নতুন কৃষি বিষয়ক লেখা কখন প্রকাশিত হবে?<span class="faq-icon" aria-hidden="true">+</span></button>
+        <div class="faq-a">নির্দিষ্ট তারিখ এখনো ঠিক হয়নি। লেখা প্রকাশিত হলে এই পেজে তার লিংক যোগ করা হবে।</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-footer" aria-label="ওয়েবসাইট ফুটার">
+  <div class="footer-grid">
+
+    <div>
+      <div class="footer-logo">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none"
+             aria-hidden="true" focusable="false">
+          <rect width="36" height="36" rx="8" fill="#27500A"/>
+          <path d="M18 6C10 10 8 20 12 28C16 20 24 16 28 10C24 8 20 6 18 6Z" fill="#7DC226"/>
+          <path d="M18 6C18 14 16 22 12 28" stroke="#A8E040" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="footer-brand">কৃষি বাংলাদেশ</span>
+      </div>
+      <p class="footer-desc">
+        বাংলাদেশের কৃষকদের জন্য একটি তথ্য পোর্টাল।<br>
+        কৃষি হেল্পলাইন: ১৬১২৩
+      </p>
+    </div>
+
+    <nav class="footer-col" aria-label="বিষয়ভিত্তিক পাতা">
+      <h4>বিষয়</h4>
+      <a href="krishi.html">কৃষি</a>
+      <a href="krishi-byabosa.html">কৃষি ব্যবসা</a>
+      <a href="krishi-rin.html">কৃষি ঋণ</a>
+      <a href="smart-farming.html">Smart Farming</a>
+      <a href="digital-agriculture.html">Digital Agriculture</a>
+    </nav>
+
+    <nav class="footer-col" aria-label="সহায়তা পাতা">
+      <h4>সহায়তা</h4>
+      <a href="krishi-ponno.html">কৃষি পণ্য</a>
+      <a href="sorkari-shubidha.html">সরকারি সুবিধা</a>
+      <a href="faq.html">FAQ</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+
+    <nav class="footer-col" aria-label="সাইট পাতা">
+      <h4>সাইট</h4>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="index.html">হোম</a>
+    </nav>
+
+  </div>
+  <div class="footer-bottom">
+    © <span id="footer-year">2026</span> কৃষি বাংলাদেশ · সর্বস্বত্ব সংরক্ষিত
+  </div>
+</footer>
+
+
+<!-- ── Shared JS ─────────────────────────────────────────── -->
+<script src="js/main.js" defer></script>
+
+</body>
+</html>
